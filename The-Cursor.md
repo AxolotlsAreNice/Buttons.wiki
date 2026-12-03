@@ -5,3 +5,5 @@ it's The Cursor
 
 # Fun Facts:
 * it feels weird because the edgs it focused on the center of your normal cursor!
+* It's the only other unique image!
+* It's made in piskel!
