@@ -3,3 +3,7 @@
 
 # Info
 The Color Picker is used to pick colors on Buttons, originally this wasn't the case, with you having to select each individual pixel to change it 
+
+# Fun Facts!
+* before public release of Update 0.1.1 the color picker had no background
+   * This was added via a `Sprite2D`Node so when selecting black you could see the colors
