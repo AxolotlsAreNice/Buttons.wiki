@@ -11,3 +11,4 @@ Not much to say about this excluding fun facts
     * Of those 7, 3 are blanks 
     * Old Code of The Pixel is leftover in the code
         * `3  var Pressed_value = 0` isn't used anymore as that code was moved to The Color Picker
+* The Pixel is one of the only images i made
