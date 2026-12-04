@@ -82,3 +82,9 @@ Added:
    11. Light Slate Gray
    12. Beige
    13. Bisque
+
+# v0.3.1
+## Info
+### Changelog
+
+minor fix
